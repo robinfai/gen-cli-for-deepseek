@@ -11,7 +11,7 @@ import {
   ToolCallConfirmationDetails,
   ToolResult,
 } from '../tools/tools.js';
-import { Schema, Type } from '@google/genai';
+import { Schema, Type } from '@gen-cli/google-genai';
 
 /**
  * A highly configurable mock tool for testing purposes.

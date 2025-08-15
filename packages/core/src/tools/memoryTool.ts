@@ -11,7 +11,7 @@ import {
   ToolConfirmationOutcome,
   Icon,
 } from './tools.js';
-import { FunctionDeclaration, Type } from '@google/genai';
+import { FunctionDeclaration, Type } from '@gen-cli/google-genai';
 import * as fs from 'fs/promises';
 import * as path from 'path';
 import { homedir } from 'os';

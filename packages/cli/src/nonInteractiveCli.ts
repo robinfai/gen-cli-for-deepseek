@@ -14,7 +14,7 @@ import {
   GeminiEventType,
   ToolErrorType,
 } from '@google/gemini-cli-core';
-import { Content, Part, FunctionCall } from '@google/genai';
+import { Content, Part, FunctionCall } from '@gen-cli/google-genai';
 
 import { parseAndFormatApiError } from './ui/utils/errorParsing.js';
 import { ConsolePatcher } from './ui/utils/ConsolePatcher.js';

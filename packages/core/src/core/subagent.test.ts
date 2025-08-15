@@ -28,7 +28,7 @@ import {
   FunctionDeclaration,
   GenerateContentConfig,
   Type,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 import { ToolErrorType } from '../tools/tool-error.js';
 
 vi.mock('./geminiChat.js');

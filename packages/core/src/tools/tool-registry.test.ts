@@ -27,7 +27,7 @@ import {
   mcpToTool,
   Type,
   Schema,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 import { spawn } from 'node:child_process';
 
 import fs from 'node:fs';
@@ -86,10 +86,10 @@ vi.mock('@modelcontextprotocol/sdk/client/sse.js', () => {
   return { SSEClientTransport: MockSSEClientTransport };
 });
 
-// Mock @google/genai mcpToTool
-vi.mock('@google/genai', async () => {
+// Mock @gen-cli/google-genai mcpToTool
+vi.mock('@gen-cli/google-genai', async () => {
   const actualGenai =
-    await vi.importActual<typeof import('@google/genai')>('@google/genai');
+    await vi.importActual<typeof import('@gen-cli/google-genai')>('@gen-cli/google-genai');
   return {
     ...actualGenai,
     mcpToTool: vi.fn().mockImplementation(() => ({

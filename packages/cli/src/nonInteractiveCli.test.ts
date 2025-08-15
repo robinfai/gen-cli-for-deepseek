@@ -13,7 +13,7 @@ import {
   GeminiEventType,
   ServerGeminiStreamEvent,
 } from '@google/gemini-cli-core';
-import { Part } from '@google/genai';
+import { Part } from '@gen-cli/google-genai';
 import { runNonInteractive } from './nonInteractiveCli.js';
 import { vi } from 'vitest';
 

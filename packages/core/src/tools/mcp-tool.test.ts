@@ -16,9 +16,9 @@ import {
 } from 'vitest';
 import { DiscoveredMCPTool, generateValidName } from './mcp-tool.js'; // Added getStringifiedResultForDisplay
 import { ToolResult, ToolConfirmationOutcome } from './tools.js'; // Added ToolConfirmationOutcome
-import { CallableTool, Part } from '@google/genai';
+import { CallableTool, Part } from '@gen-cli/google-genai';
 
-// Mock @google/genai mcpToTool and CallableTool
+// Mock @gen-cli/google-genai mcpToTool and CallableTool
 // We only need to mock the parts of CallableTool that DiscoveredMCPTool uses.
 const mockCallTool = vi.fn();
 const mockToolMethod = vi.fn();

@@ -18,7 +18,7 @@ import {
   GenerateContentConfig,
   FunctionDeclaration,
   Type,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 import { GeminiChat } from './geminiChat.js';
 
 /**

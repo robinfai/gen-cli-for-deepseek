@@ -20,7 +20,7 @@ import {
   SlashCommand,
 } from './types.js';
 import { createMockCommandContext } from '../../test-utils/mockCommandContext.js';
-import { Content } from '@google/genai';
+import { Content } from '@gen-cli/google-genai';
 import { GeminiClient } from '@google/gemini-cli-core';
 
 import * as fsPromises from 'fs/promises';

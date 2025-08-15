@@ -12,7 +12,7 @@ import {
   EmbedContentResponse,
   GenerateContentResponse,
   GoogleGenAI,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 import { findIndexAfterFraction, GeminiClient } from './client.js';
 import { AuthType, ContentGenerator } from './contentGenerator.js';
 import { GeminiChat } from './geminiChat.js';
@@ -31,7 +31,7 @@ const mockGenerateContentFn = vi.fn();
 const mockEmbedContentFn = vi.fn();
 const mockTurnRunFn = vi.fn();
 
-vi.mock('@google/genai');
+vi.mock('@gen-cli/google-genai');
 vi.mock('./turn', () => {
   // Define a mock class that has the same shape as the real Turn
   class MockTurn {
@@ -228,7 +228,7 @@ describe('Gemini Client (client.ts)', () => {
   });
 
   // NOTE: The following tests for startChat were removed due to persistent issues with
-  // the @google/genai mock. Specifically, the mockChatCreateFn (representing instance.chats.create)
+  // the @gen-cli/google-genai mock. Specifically, the mockChatCreateFn (representing instance.chats.create)
   // was not being detected as called by the GeminiClient instance.
   // This likely points to a subtle issue in how the GoogleGenerativeAI class constructor
   // and its instance methods are mocked and then used by the class under test.
@@ -239,7 +239,7 @@ describe('Gemini Client (client.ts)', () => {
   // it('startChat should call getCoreSystemPrompt with empty string if userMemory is empty', async () => { ... });
 
   // NOTE: The following tests for generateJson were removed due to persistent issues with
-  // the @google/genai mock, similar to the startChat tests. The mockGenerateContentFn
+  // the @gen-cli/google-genai mock, similar to the startChat tests. The mockGenerateContentFn
   // (representing instance.models.generateContent) was not being detected as called, or the mock
   // was not preventing an actual API call (leading to API key errors).
   // For future debugging, ensure `this.client.models.generateContent` in `GeminiClient` correctly

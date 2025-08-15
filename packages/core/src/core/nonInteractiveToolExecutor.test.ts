@@ -12,7 +12,7 @@ import {
   ToolResult,
   Config,
 } from '../index.js';
-import { Part } from '@google/genai';
+import { Part } from '@gen-cli/google-genai';
 import { MockTool } from '../test-utils/tools.js';
 
 const mockConfig = {

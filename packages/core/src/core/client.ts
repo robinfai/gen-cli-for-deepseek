@@ -12,7 +12,7 @@ import {
   Content,
   Tool,
   GenerateContentResponse,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 import {
   getDirectoryContextString,
   getEnvironmentContext,

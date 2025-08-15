@@ -27,7 +27,7 @@ import {
   ThinkingConfig,
   ToolListUnion,
   ToolConfig,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 
 export interface CAGenerateContentRequest {
   model: string;

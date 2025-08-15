@@ -16,7 +16,7 @@ import {
   Part,
   GenerateContentResponseUsageMetadata,
   Tool,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 import { retryWithBackoff } from '../utils/retry.js';
 import { isFunctionResponse } from '../utils/messageInspectors.js';
 import { ContentGenerator, AuthType } from './contentGenerator.js';

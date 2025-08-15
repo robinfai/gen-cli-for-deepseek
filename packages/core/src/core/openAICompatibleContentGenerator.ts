@@ -9,7 +9,7 @@ import {
   Part,
   ContentListUnion,
   PartUnion,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 import OpenAI from 'openai';
 import { ContentGenerator } from './contentGenerator.js';
 import { jsonrepair } from 'jsonrepair';

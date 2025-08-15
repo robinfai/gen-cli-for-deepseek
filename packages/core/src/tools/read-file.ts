@@ -15,7 +15,7 @@ import {
   ToolLocation,
   ToolResult,
 } from './tools.js';
-import { PartUnion, Type } from '@google/genai';
+import { PartUnion, Type } from '@gen-cli/google-genai';
 import {
   processSingleFileContent,
   getSpecificMimeType,

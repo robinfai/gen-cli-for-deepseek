@@ -18,7 +18,7 @@ import {
   FunctionCall,
   FunctionDeclaration,
   Type,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 
 type ToolParams = Record<string, unknown>;
 

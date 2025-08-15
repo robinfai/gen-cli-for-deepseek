@@ -11,11 +11,11 @@ import {
   createContentGeneratorConfig,
 } from './contentGenerator.js';
 import { createCodeAssistContentGenerator } from '../code_assist/codeAssist.js';
-import { GoogleGenAI } from '@google/genai';
+import { GoogleGenAI } from '@gen-cli/google-genai';
 import { Config } from '../config/config.js';
 
 vi.mock('../code_assist/codeAssist.js');
-vi.mock('@google/genai');
+vi.mock('@gen-cli/google-genai');
 
 const mockConfig = {} as unknown as Config;
 

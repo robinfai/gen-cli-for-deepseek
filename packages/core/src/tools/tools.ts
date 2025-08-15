@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { FunctionDeclaration, PartListUnion, Schema } from '@google/genai';
+import { FunctionDeclaration, PartListUnion, Schema } from '@gen-cli/google-genai';
 import { ToolErrorType } from './tool-error.js';
 import { DiffUpdateResult } from '../ide/ideContext.js';
 
@@ -150,7 +150,7 @@ export interface ToolBuilder<
   icon: Icon;
 
   /**
-   * Function declaration schema from @google/genai.
+   * Function declaration schema from @gen-cli/google-genai.
    */
   schema: FunctionDeclaration;
 

@@ -10,7 +10,7 @@ import {
   FunctionCall,
   FunctionDeclaration,
   FinishReason,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 import {
   ToolCallConfirmationDetails,
   ToolResult,

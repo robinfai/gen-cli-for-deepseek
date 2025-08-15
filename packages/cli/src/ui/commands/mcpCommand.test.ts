@@ -16,7 +16,7 @@ import {
 } from '@google/gemini-cli-core';
 
 import { MessageActionReturn } from './types.js';
-import { Type, CallableTool } from '@google/genai';
+import { Type, CallableTool } from '@gen-cli/google-genai';
 
 vi.mock('@google/gemini-cli-core', async (importOriginal) => {
   const actual =

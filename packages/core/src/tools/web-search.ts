@@ -4,9 +4,9 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { GroundingMetadata } from '@google/genai';
+import { GroundingMetadata } from '@gen-cli/google-genai';
 import { BaseTool, Icon, ToolResult } from './tools.js';
-import { Type } from '@google/genai';
+import { Type } from '@gen-cli/google-genai';
 import { SchemaValidator } from '../utils/schemaValidator.js';
 
 import { getErrorMessage } from '../utils/errors.js';

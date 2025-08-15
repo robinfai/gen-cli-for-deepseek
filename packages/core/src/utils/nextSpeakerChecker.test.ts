@@ -5,7 +5,7 @@
  */
 
 import { describe, it, expect, vi, beforeEach, Mock, afterEach } from 'vitest';
-import { Content, GoogleGenAI, Models } from '@google/genai';
+import { Content, GoogleGenAI, Models } from '@gen-cli/google-genai';
 import { DEFAULT_GEMINI_FLASH_MODEL } from '../config/models.js';
 import { GeminiClient } from '../core/client.js';
 import { Config } from '../config/config.js';
@@ -30,9 +30,9 @@ const mockGoogleGenAIInstance = {
   // Add other methods of GoogleGenAI if they are directly used by GeminiChat constructor or its methods
 } as unknown as GoogleGenAI;
 
-vi.mock('@google/genai', async () => {
+vi.mock('@gen-cli/google-genai', async () => {
   const actualGenAI =
-    await vi.importActual<typeof import('@google/genai')>('@google/genai');
+    await vi.importActual<typeof import('@gen-cli/google-genai')>('@gen-cli/google-genai');
   return {
     ...actualGenAI,
     GoogleGenAI: vi.fn(() => mockGoogleGenAIInstance), // Mock constructor to return the predefined instance

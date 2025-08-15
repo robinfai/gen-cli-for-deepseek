@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { Schema } from '@google/genai';
+import { Schema } from '@gen-cli/google-genai';
 import AjvPkg from 'ajv';
 // Ajv's ESM/CJS interop: use 'any' for compatibility as recommended by Ajv docs
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -35,7 +35,7 @@ export class SchemaValidator {
   }
 
   /**
-   * Converts @google/genai's Schema to an object compatible with avj.
+   * Converts @gen-cli/google-genai's Schema to an object compatible with avj.
    * This is necessary because it represents Types as an Enum (with
    * UPPERCASE values) and minItems and minLength as strings, when they should be numbers.
    */

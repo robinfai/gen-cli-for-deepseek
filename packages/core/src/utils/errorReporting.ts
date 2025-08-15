@@ -7,7 +7,7 @@
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { Content } from '@google/genai';
+import { Content } from '@gen-cli/google-genai';
 
 interface ErrorReportData {
   error: { message: string; stack?: string } | { message: string };

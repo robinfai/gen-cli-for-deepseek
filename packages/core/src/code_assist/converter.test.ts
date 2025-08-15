@@ -15,7 +15,7 @@ import {
   GenerateContentResponse,
   FinishReason,
   BlockedReason,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 
 describe('converter', () => {
   describe('toCodeAssistRequest', () => {

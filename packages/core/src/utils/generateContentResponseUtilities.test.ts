@@ -20,7 +20,7 @@ import {
   Part,
   FinishReason,
   SafetyRating,
-} from '@google/genai';
+} from '@gen-cli/google-genai';
 
 const mockTextPart = (text: string): Part => ({ text });
 const mockFunctionCallPart = (
